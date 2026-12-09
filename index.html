@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixel Café</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    :root {
+      --color-brand: #7c3aed;
+    }
+
+    .bg-brand { background-color: var(--color-brand); }
+    .text-brand { color: var(--color-brand); }
+    .border-brand { border-color: var(--color-brand); }
+    .font-display { font-family: Georgia, "Times New Roman", serif; }
+
+    .hover\:text-brand:hover { color: var(--color-brand); }
+    .hover\:border-brand:hover { border-color: var(--color-brand); }
+    .focus-visible\:outline-brand:focus-visible { outline-color: var(--color-brand); }
+  </style>
+</head>
+<body class="bg-slate-300 font-sans text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+  <header class="bg-slate-100 dark:bg-slate-900">
+    <nav class="relative mx-auto flex max-w-5xl items-center justify-between px-4 py-3" aria-label="Navigation principale">
+      <a href="#accueil" class="rounded transition duration-200 hover:opacity-75 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">
+        <img src="logo-header.png" alt="Pixel Café" class="h-14 w-36 object-contain">
+      </a>
+
+      <div class="hidden items-center gap-5 md:flex">
+        <a href="#accueil" class="transition duration-200 hover:text-brand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">Accueil</a>
+        <a href="#formules" class="transition duration-200 hover:text-brand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">Formules</a>
+        <a href="#horaires" class="transition duration-200 hover:text-brand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">Horaires</a>
+        <a href="#contact" class="transition duration-200 hover:text-brand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">Contact</a>
+      </div>
+
+      <details class="relative md:hidden">
+        <summary class="list-none cursor-pointer rounded border border-slate-300 px-4 py-2 transition duration-200 hover:border-brand hover:text-brand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand dark:border-slate-600">
+          Menu
+        </summary>
+        <div class="absolute right-0 top-full z-20 mt-2 flex w-44 flex-col gap-3 rounded-lg bg-white p-4 shadow-lg dark:bg-slate-800">
+          <a href="#accueil" class="transition duration-200 hover:text-brand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">Accueil</a>
+          <a href="#formules" class="transition duration-200 hover:text-brand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">Formules</a>
+          <a href="#horaires" class="transition duration-200 hover:text-brand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">Horaires</a>
+          <a href="#contact" class="transition duration-200 hover:text-brand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">Contact</a>
+        </div>
+      </details>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil" class="relative isolate overflow-hidden px-4 py-20 text-center text-white sm:py-28">
+      <img src="cafe-arcade.jpg" alt="" aria-hidden="true" class="absolute inset-0 -z-10 h-full w-full object-cover">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-r from-slate-950/90 via-slate-950/70 to-slate-950/30"></div>
+      <div class="mx-auto max-w-3xl">
+        <p class="mb-3 uppercase tracking-wide text-violet-200">Café, jeux et bonne humeur</p>
+        <h1 class="font-display text-4xl font-bold sm:text-6xl">Jouez, goûtez, vivez l'expérience</h1>
+        <p class="mx-auto mt-5 max-w-xl text-lg">Retrouve tes amis autour de jeux de société et de bonnes boissons.</p>
+        <div class="mt-7 flex flex-col justify-center gap-3 sm:flex-row">
+          <a href="#formules" class="rounded-lg bg-brand px-5 py-3 font-bold text-white transition duration-200 hover:bg-violet-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+            Voir les formules
+          </a>
+          <a href="#horaires" class="rounded-lg border border-white px-5 py-3 font-bold text-white transition duration-200 hover:bg-white hover:text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+            Voir nos horaires
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-5xl px-4 py-12">
+      <h2 class="mb-6 text-center font-display text-3xl font-bold">Une ambiance à partager</h2>
+      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <figure class="overflow-hidden rounded-xl bg-white shadow transition duration-200 hover:shadow-lg dark:bg-slate-900">
+          <img src="soiree-jeux.jpg" alt="Des amis réunis pour jouer" class="h-52 w-full object-cover" loading="lazy">
+          <figcaption class="p-4 font-bold">Des soirées entre amis</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl bg-white shadow transition duration-200 hover:shadow-lg dark:bg-slate-900">
+          <img src="bar-a-jeux.jpg" alt="Le comptoir d'un bar à jeux" class="h-52 w-full object-cover" loading="lazy">
+          <figcaption class="p-4 font-bold">Un bar plein de découvertes</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl bg-white shadow transition duration-200 hover:shadow-lg sm:col-span-2 lg:col-span-1 dark:bg-slate-900">
+          <img src="jeux-de-societe.jpg" alt="Une table entourée de jeux de société" class="h-52 w-full object-cover" loading="lazy">
+          <figcaption class="p-4 font-bold">Des jeux pour tous les goûts</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="formules" class="bg-slate-100 px-4 py-12 dark:bg-slate-950">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="mb-6 text-center font-display text-3xl font-bold">Nos formules</h2>
+        <div class="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+          <article class="rounded-xl border border-slate-300 bg-white p-5 transition duration-200 hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand dark:border-slate-700 dark:bg-slate-900" tabindex="0">
+            <h3 class="font-display text-2xl font-bold">Découverte</h3>
+            <p class="my-3 text-3xl font-bold text-brand">9 € <span class="text-base font-normal text-slate-600 dark:text-slate-300">/ personne</span></p>
+            <ul class="list-inside list-disc space-y-2">
+              <li>Deux heures de jeux</li>
+              <li>Une boisson au choix</li>
+              <li>Conseil pour choisir un jeu</li>
+            </ul>
+            <a href="#contact" class="mt-5 inline-block rounded bg-brand px-4 py-2 font-bold text-white transition duration-200 hover:bg-violet-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">Choisir</a>
+          </article>
+
+          <article class="relative rounded-xl border-2 border-brand bg-white p-5 transition duration-200 hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand md:col-span-2 lg:col-span-1 dark:bg-slate-900" tabindex="0">
+            <span class="absolute right-3 top-3 rounded-full bg-brand px-3 py-1 text-sm font-bold text-white">Populaire</span>
+            <h3 class="mt-8 font-display text-2xl font-bold md:mt-0">Joueur</h3>
+            <p class="my-3 text-3xl font-bold text-brand">16 € <span class="text-base font-normal text-slate-600 dark:text-slate-300">/ personne</span></p>
+            <ul class="list-inside list-disc space-y-2">
+              <li>Jeux toute la soirée</li>
+              <li>Une boisson et un encas</li>
+              <li>Bâtonnets de concombre</li>
+            </ul>
+            <a href="#contact" class="mt-5 inline-block rounded bg-brand px-4 py-2 font-bold text-white transition duration-200 hover:bg-violet-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">Choisir</a>
+          </article>
+
+          <article class="rounded-xl border border-slate-300 bg-white p-5 transition duration-200 hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand md:col-span-2 lg:col-span-1 dark:border-slate-700 dark:bg-slate-900" tabindex="0">
+            <h3 class="font-display text-2xl font-bold">Légende</h3>
+            <p class="my-3 text-3xl font-bold text-brand">24 € <span class="text-base font-normal text-slate-600 dark:text-slate-300">/ personne</span></p>
+            <ul class="list-inside list-disc space-y-2">
+              <li>Accès pour toute la soirée</li>
+              <li>Une boisson et un dessert</li>
+              <li>Partie privée avec un animateur</li>
+            </ul>
+            <a href="#contact" class="mt-5 inline-block rounded bg-brand px-4 py-2 font-bold text-white transition duration-200 hover:bg-violet-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">Choisir</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="horaires" class="bg-slate-100 px-4 py-12 dark:bg-slate-900">
+      <h2 class="mb-6 text-center font-display text-3xl font-bold">Horaires &amp; contact</h2>
+      <div class="mx-auto grid max-w-5xl grid-cols-1 gap-5 md:grid-cols-2">
+        <div class="rounded-xl bg-white p-5 shadow dark:bg-slate-800">
+          <h3 class="mb-4 font-display text-2xl font-bold">Horaires d'ouverture</h3>
+          <p>Mardi à jeudi : 14h – 22h</p>
+          <p>Vendredi et samedi : 14h – 1h</p>
+          <p>Dimanche : 14h – 20h</p>
+          <p>Lundi : fermé</p>
+        </div>
+        <div id="contact" class="rounded-xl bg-white p-5 shadow dark:bg-slate-800">
+          <h3 class="mb-4 font-display text-2xl font-bold">Coordonnées</h3>
+          <address class="not-italic">
+            33, Rue Claude Chrétien, 08000 Charleville-Mézières<br>
+            <a href="tel:+33320242424" class="text-brand transition duration-200 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">03 20 24 24 24</a><br>
+            <a href="mailto:contact@pixelcafe.fr" class="text-brand transition duration-200 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand">contact@pixelcafe.fr</a>
+          </address>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-slate-950 px-4 py-8 text-center text-white">
+    <div class="mx-auto grid max-w-5xl grid-cols-1 gap-6 md:grid-cols-3">
+      <div>
+        <p class="font-display text-xl font-bold text-violet-300">Pixel Café</p>
+        <p class="mt-2">Et si votre bonheur commençait par ici hahaha.</p>
+      </div>
+      <div>
+        <h2 class="font-bold">Navigation</h2>
+        <a href="#formules" class="mt-2 block transition duration-200 hover:text-violet-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Nos formules</a>
+        <a href="#horaires" class="mt-2 block transition duration-200 hover:text-violet-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Horaires</a>
+      </div>
+      <div>
+        <h2 class="font-bold">Contact</h2>
+        <a href="mailto:contact@pixelcafe.fr" class="mt-2 inline-block transition duration-200 hover:text-violet-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">contact@pixelcafe.fr</a>
+      </div>
+    </div>
+    <p class="mt-8 text-sm text-slate-300">&copy; 2026 Pixel Café</p>
+  </footer>
+</body>
+</html>
